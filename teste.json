@@ -1,0 +1,6 @@
+{
+ "quando": "2026-12-15T17:08:27",
+ "google": "ok",
+ "cloudflare": "erro: HTTP 403: {\"success\":false,\"errors\":[{\"code\":10000,\"message\":\"This bearer token type is no longer supported. Use an API token instead.\"}],\"messages\":[],\"result\":null}\n",
+ "instagram": "faltando"
+}
